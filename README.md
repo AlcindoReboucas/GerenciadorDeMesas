@@ -216,7 +216,7 @@ A impressão é otimizada para papel térmico de 80mm com:
 
 ## 👨‍💻 Autores
 
-- **Alcindo Rebouças** - Desenvolvedor - [GitHub](https://github.com/seu-usuario)
+- **Alcindo Rebouças** - Desenvolvedor - [GitHub](https://github.com/AlcindoReboucas)
 
 ---
 
