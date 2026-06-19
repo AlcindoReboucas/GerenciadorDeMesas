@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G.Mesas Rest</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="logo.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="logo.png">
+    <link rel="shortcut icon" href="logo.png">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+    <div class="header-content">
+        <div class="header-left">
+            <img src="logo.png" alt="Logo Restaurante" class="logo" onerror="this.style.display='none'">
+            <h1>Gerenciador de Mesas</h1>
+        </div>
+        <div style="display:flex;gap:10px;">
+            <button class="btn-primary" onclick="adicionarMesa()">➕ Nova Mesa</button>
+        </div>
+    </div>
+</header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="main-container">
+        
+        <!-- ÁREA DE CONTEÚDO (MESAS OU CARDÁPIO) -->
+        <div class="conteudo-container" id="conteudoContainer">
+            <!-- MESAS -->
+            <div class="mesas-container" id="mesasContainer">
+                <div class="mesas-grid" id="mesas">
+                    <!-- Mesa 1 (inicial) -->
+                    <section class="mesa-card" onclick="abrirMesa(this)">
+                        <div class="mesa-header">
+                            <h2>Mesa 1</h2>
+                            <span class="mesa-status livre">● Livre</span>
+                        </div>
+                        <div class="mesa-info">
+                            <span>0 itens</span>
+                            <span>R$ 0,00</span>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- CARDÁPIO COM CATEGORIAS (inicialmente oculto) -->
+            <div class="cardapio-container" id="cardapioContainer" style="display: none;">
+                <div class="cardapio-header">
+                    <h2>📋 Cardápio</h2>
+                    <button class="btn-voltar" onclick="fecharCardapio()">
+                        ← Voltar
+                    </button>
+                </div>
+                
+                <!-- FILTRO POR CATEGORIA -->
+                <div class="filtro-categorias" id="filtroCategorias">
+                    <button class="filtro-btn ativo" data-categoria="todos" onclick="filtrarCardapio('todos')">
+                        📋 Todos
+                    </button>
+                    <!-- Categorias serão carregadas aqui -->
+                </div>
+                
+                <div id="listaCardapio" class="cardapio-grid">
+                    <div class="loading">🔄 Carregando cardápio...</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAINEL LATERAL -->
+        <aside class="painel-lateral" id="painel">
+            <div class="painel-vazio">
+                <span class="icone-vazio">🪑</span>
+                <h3>Nenhuma mesa selecionada</h3>
+                <p>Clique em uma mesa para visualizar os pedidos</p>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
