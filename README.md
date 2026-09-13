@@ -8,7 +8,7 @@ Este **Gerenciador de Mesas** foi desenvolvido como projeto para a disciplina de
 O sistema permite que atendentes controlem mesas, adicionem pedidos, visualizem o cardápio por categorias e imprimam contas em formato de nota fiscal térmica.
 
 
-![alt text](image.png)
+![alt text](public/assets/images/logo.png)
 
 
 ---
@@ -85,16 +85,34 @@ O sistema permite que atendentes controlem mesas, adicionem pedidos, visualizem 
 
 ```
 📂 gerenciador-de-mesas/
-├── 📄 index.js              # Servidor Express
-├── 📄 controller.js         # Controladores das rotas
-├── 📄 repository.js         # Acesso ao banco de dados
-├── 📄 database.js           # Conexão PostgreSQL
-├── 📄 index.html            # Página principal
-├── 📄 script.js             # Lógica do frontend
-├── 📄 styles.css            # Estilos CSS
-├── 📄 .env                  # Variáveis de ambiente
-├── 📄 package.json          # Dependências do projeto
-└── 📄 README.md             # Documentação
+├── 📁 src/
+│   ├── 📁 config/
+│   │   ├── 📄 env.js           # Carregamento de variáveis de ambiente
+│   │   └── 📄 database.js      # Conexão PostgreSQL
+│   ├── 📁 controllers/
+│   │   └── 📄 controller.js    # Controladores das rotas
+│   ├── 📁 repositories/
+│   │   └── 📄 repository.js    # Acesso ao banco de dados
+│   ├── 📁 routes/
+│   │   └── 📄 restaurantRoutes.js # Rotas da API
+│   └── 📄 server.js            # Inicialização do servidor
+├── 📁 public/
+│   ├── 📁 assets/
+│   │   └── 📁 images/
+│   │       └── 🖼️ logos e screenshots
+│   ├── 📁 css/
+│   │   └── 📄 styles.css       # Estilos CSS
+│   ├── 📁 js/
+│   │   └── 📄 script.js        # Lógica do frontend
+│   └── 📄 index.html           # Página principal
+├── 📁 database/
+│   └── 📄 Restaurante_gerenciadorDeMesas.sql
+├── 📄 .env                     # Variáveis de ambiente
+├── 📄 .env.example             # Exemplo de configuração
+├── 📄 package.json             # Dependências do projeto
+├── 📄 index.js                 # Entry point
+├── 📄 README.md                # Documentação
+└── 📄 .gitignore              # Arquivos ignorados
 ```
 
 ---
@@ -200,16 +218,16 @@ A impressão é otimizada para papel térmico de 80mm com:
 ## 📸 Capturas de Tela
 
 ### **Tela Principal**
-![Tela Principal](image-3.png)
+![Tela Principal](public/assets/images/image-3.png)
 
 ### **Cardápio com Categorias**
-![Cardápio](image-5.png)
+![Cardápio](public/assets/images/image-5.png)
 
 ### **Painel de Pedidos**
-![Painel](image-4.png)
+![Painel](public/assets/images/image-4.png)
 
 ### **Impressão de Nota**
-![Nota Fiscal](image-6.png)
+![Nota Fiscal](public/assets/images/image-6.png)
 
 
 ---

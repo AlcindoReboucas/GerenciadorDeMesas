@@ -1,5 +1,5 @@
-import { database } from "./database.js";
-import { FoodRepository } from "./repository.js";
+import { database } from "../config/database.js";
+import { FoodRepository } from "../repositories/repository.js";
 
 const foodRep = new FoodRepository(database);
 
